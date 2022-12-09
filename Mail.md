@@ -1,6 +1,3 @@
-Mail
-====
-
 So you need to create a [GPG key](other link) and initialize pass
 
     pass init gpg-id
