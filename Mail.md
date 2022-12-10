@@ -2,24 +2,28 @@ So you need to create a [GPG key](other link) and initialize pass
 
     pass init gpg-id
 
+Mail are configured to use protocol imaps with smtp.
+
 Personal Account
 ----------------
 
-Create a `pass` entry.
+Create a `pass` entry, [disroot.org](https://disroot.org/en/services/email), for example, only accepts passwords with a maximum of 64 characters.
 
-    pass generate mail/personal 90
+    pass generate mail/personal 64
     ...longpassword...
 
 Next, edit the file.
 
     pass edit mail/personal
 
-We need 3 fields `pass`, `user` and `imaps`
+Keep the first line, we need to add 3 more fields `pass`, `user`, `name` and `smtp`
 
 ```json
+...longpassword...
 pass: ...longpassword...
-user: personal
-imaps: imaps.ggg.com
+user: personal@mail.com
+name: personal
+smtp: personal@mail.com:587
 ```
 
 You can add any other field if you need like `answer_the_question` or `url`.
