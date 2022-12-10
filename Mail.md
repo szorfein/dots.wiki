@@ -16,13 +16,14 @@ Next, edit the file.
 
     pass edit mail/personal
 
-Keep the first line, we need to add 3 more fields `pass`, `user`, `name` and `smtp`
+Keep the first line, we need to add 5 more fields `pass`, `user`, `name`, `imap` and `smtp`
 
-```json
+```txt
 ...longpassword...
 pass: ...longpassword...
 user: personal@mail.com
 name: personal
+imap: personal@mail.com:993
 smtp: personal@mail.com:587
 ```
 
