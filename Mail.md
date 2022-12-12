@@ -16,14 +16,15 @@ Next, edit the file.
 
     pass edit mail/personal
 
-Keep the first line, we need to add 5 more fields `pass`, `user`, `name`, `imap` and `smtp`
+Keep the first line, we need to add 6 more fields `pass`, `user`, `name`, `imap`, `imap_port` and `smtp`
 
-```txt
+```yml
 ...longpassword...
-pass: ...longpassword...
 user: personal@mail.com
+imap: mail.com
+imap_port: 993
 name: personal
-imap: personal@mail.com:993
+pass: ...longpassword...
 smtp: personal@mail.com:587
 ```
 
